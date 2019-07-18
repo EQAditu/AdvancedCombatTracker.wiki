@@ -1,1 +1,3 @@
 Welcome to the Advanced Combat Tracker wiki!
+
+__TOC__
