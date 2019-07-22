@@ -75,7 +75,7 @@ void oFormActMain_AfterCombatAction(bool isImport, CombatActionEventArgs actionI
 ## Demo sample
 I added a download of a good starting point for creating a new ACT plugin. The plugin is an instance of a `UserControl` and saves a settings file.
 
-[ACT_Plugin-Sample.zip](https://advancedcombattracker.com/includes/page-download.php?id=32)
+[ACT_Plugin-Sample.zip](https://advancedcombattracker.com/includes/page-download.php?id=32)  ([Browse source](https://github.com/EQAditu/AdvancedCombatTracker/tree/master/Plugins/ACT_Plugin_Sample))
 
 Since it is a `UserControl`, you can double-click the .cs file in Visual Studio and change the UI in the designer. It comes with one sample `TextBox` that is saved to a configuration file... just use it as an example on how to add other controls to the XML settings file.
 
