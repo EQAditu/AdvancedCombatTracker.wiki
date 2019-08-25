@@ -1,7 +1,7 @@
 # Intro
 The main download page of the Advanced Combat Tracker website lists a number of parsing plugins and more general plugins.  Each of these can be downloaded directly by ACT using the **Startup Wizard** or **Get Plugins** button.  This page is a description of how to get a 3rd party plugin listed in these places for ACT users to find more easily.  Using these methods also allows usage of ACT's APIs for version checking and automatic updates.
 
-There is no automatic method of getting listed to prevent abuse or misconfiguration.  You can send me an email(found in the **About** tab of ACT), send me a PM on the [ACT Forums](https://forums.advancedcombattracker.com/) or maybe even find me on Discord(EQAditu#2691).
+To prevent abuse and/or misconfiguration, there is no self-serve method of getting listed.  You can send me an email(found in the **About** tab of ACT), send me a PM on the [ACT Forums](https://forums.advancedcombattracker.com/) or maybe even find me on Discord(EQAditu#2691).
 
 # Required Info
 There are a few basic things I need to know to list the plugin properly...
