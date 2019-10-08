@@ -14,7 +14,7 @@ Once in the IDE, create a new project. A class library template is probably your
 
 The first thing you will want to do is add ACT as an assembly reference. In the **Solution Explorer**, right-click **References** and **Add Reference...** browse to where ACT, and hopefully the documentation XML, and select "*Advanced Combat Tracker.exe*". This will allow you access to the `Advanced_Combat_Tracker` namespace. You can add a `using Advanced_Combat_Tracker;` line to the top of the file to make typing easier.
 
-As said previously, you must implement the interface `IActPluginV1`. This is done by adding a colon after your class's name and typing out the interface name. When the IDE recognizes the interface it will make a box appear to allow you to automatically create the interface member stubs within your class. (Shift-Alt-F10 will open the option box)
+As said previously, you must implement the interface `IActPluginV1`. This is done by adding a colon after your class's name and typing out the interface name. When the IDE recognizes the interface it will make a box appear to allow you to automatically create the interface member stubs within your class. (`Shift-Alt-F10` *or* `Ctrl-.` will open the option box)
 
 Once these methods are created, the plugin is technically ready for use, however it won't do anything. Creating plugin contents should be another post.
 
@@ -40,7 +40,7 @@ This will add `System.dll` to the references from the Global Assembly Cache(GAC)
 ## How to debug plugin source using Visual Studio
 The problem is that you cannot "start" a plugin within the IDE in order to debug it. The plugin must be loaded by ACT. Put those two together... you must have the IDE start ACT so that the plugin is executed within the IDE.
 
-To enable this, go to the **Properties** of your project.  In the **Debug** tab, select the **Start action** "Start external program" and browse to the copy of **Advanced Combat Tracker** you're referencing.  Save the changes, and now when you run the project, Advanced Combat Tracker will start.  Important: Visual Studio will may no longer compile your project when starting ACT as your assembly is not depended upon.  Make sure to compile your plugin before starting debugging.
+To enable this, go to the **Properties** of your project.  In the **Debug** tab, select the **Start action** "Start external program" and browse to the copy of **Advanced Combat Tracker** you're referencing.  Save the changes, and now when you run the project, Advanced Combat Tracker will start.  **Important:** Visual Studio may no longer automatically compile your project when starting ACT... This is because your assembly is not depended upon by ACT to run.  Make sure to compile your plugin *before* starting debugging.
 
 Initially, there will be nothing to debug.  You must go into the **Plugins** tab and enable your plugin.  The easiest way is to add the DLL file that your project compiles.  The Output window in Visual Studio should mention symbols being loaded and your breakpoints can be hit.  If you point ACT at your source-code file as a plugin, understand that ACT will optimize the assembly it creates so that debugging will be more difficult.  Visual Studio may also refuse to hit breakpoints or acknowledge that your source matches the assembly loaded in ACT if "Just My Code" is enabled in Visual Studio.
 
