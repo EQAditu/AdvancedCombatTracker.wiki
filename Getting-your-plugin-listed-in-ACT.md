@@ -36,8 +36,8 @@ Once hosted, several ACT API methods become available.
   - `PluginGetRemoteDateUtc()` gets the timestamp from the FTP uploaded file.
   - `PluginGetRemoteVersion()` gets a version string from a *.version file that must be placed next to and named after the plugin file.  Such as `plugin.dll.version`.
 * If the plugin is hosted on GitHub
-  - `PluginGetRemoteDateUtc()` gets the latest release(checked once per 10 mins) and uses the *updated* time of the asset.  (the asset must maintain the same index each release)
-  - `PluginGetRemoteVersion()` gets the latest release(checked once per 10 mins) and uses the *release tag name* as the version string.
+  - `PluginGetRemoteDateUtc()` gets the latest release(checked once per 3 mins) and uses the *updated* time of the asset.  (the asset must maintain the same index each release)
+  - `PluginGetRemoteVersion()` gets the latest release(checked once per 3 mins) and uses the *release tag name* as the version string.
 
 # Final Implementation
 Once you have configured your plugin with the ID that is given, you may wish to test things before the listing goes public on the ACT website.  Once everything is ready, the ID will be made public and the plugin will appear on the Downloads page and within ACT where applicable.  To update your plugin, simply replace the files on the FTP or make a new release on GitHub.  The rest is automatic.
