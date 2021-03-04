@@ -35,6 +35,8 @@ This will add `System.dll` to the references from the Global Assembly Cache(GAC)
 [assembly: AssemblyCompany("EQAditu")]
 [assembly: AssemblyVersion("1.0.0.2")]
 ```
+
+If your referenced assembly is not in the GAC, you may have to do some extra work.  You may find it easy to just put your referenced assembly in ACT's program folder but this is *strongly* discouraged as it can break other plugins looking for newer versions of common assemblies.  The cleaner method is to subscribe to the `AppDomain.`[`AssemblyResolve`](https://docs.microsoft.com/en-us/dotnet/api/system.appdomain.assemblyresolve?view=netframework-4.8) event.  This event will fire any time a plugin references an assembly that ACT or another plugin has not yet loaded.  But be warned... if your plugin has a class-scope reference to the assembly, the event will fire before you can subscribe to it.  To avoid this scenario, only use the referenced assemblies in inner-scopes such as sub-classes or methods.  (not as class direct members)
 ***
 
 ## How to debug plugin source using Visual Studio
