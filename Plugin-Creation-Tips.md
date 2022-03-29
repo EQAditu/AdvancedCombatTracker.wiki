@@ -1,5 +1,5 @@
 # Plugin Creation Tips
-Plugins for ACT are standard .NET assemblies. They can either be pre-compiled (\*.dll / \*.exe), or ACT can compile plugin source code on-the-fly (\*.cs / \*.vb).
+Plugins for ACT are normal .NET Framework(4.x) assemblies. They can either be pre-compiled (\*.dll / \*.exe), or ACT can compile plugin source code on-the-fly (\*.cs / \*.vb).
 
 To be loaded by ACT, they must implement the plugin interface `Advanced_Combat_Tracker.`[`IActPluginV1`](https://advancedcombattracker.com/apidoc/?topic=html/T_Advanced_Combat_Tracker_IActPluginV1.htm). This interface consists of a main entry point, and a exit method to dispose resources in.
 
