@@ -6,7 +6,7 @@ To be loaded by ACT, they must implement the plugin interface `Advanced_Combat_T
 To create plugins I suggest you use an IDE like Visual Studio.
 Microsoft supplies, free of charge, Community versions of their Visual Studio suites. The only caveat is that you must link it to a Microsoft account so that it can activate/maintain the free license.
 
-Documentation on ACT's API can be found [here](https://advancedcombattracker.com/apidoc/)([archive](https://advancedcombattracker.com/includes/page-download.php?id=8)). This contains the API in HTML format, and XML format. The HTML format should be obvious, the XML format can be specially used inside of IDEs to describe objects as you use them. Place the `Advanced Combat Tracker.XML` file with the ACT EXE file reference and Visual Studio will use it automatically. 
+Documentation on ACT's API can be found [here](https://advancedcombattracker.com/apidoc/)([archive](https://advancedcombattracker.com/includes/page-download.php?id=8)). This contains the API in HTML format, and XML format. The HTML format should be obvious, the XML format can be specially used inside of IDEs to describe objects as you use them. Place the `Advanced Combat Tracker.XML` file with the ACT EXE file reference and Visual Studio will use it automatically.  In other words, put the XML file in ACT's install folder for Intellisense to function.
 
 ***
 ## Creating a new plugin
@@ -84,3 +84,5 @@ Since it is a `UserControl`, you can double-click the .cs file in Visual Studio 
 The **.csproj* file comes pre-configured to start ACT as the debugging process as described above but only if ACT is in the default install location. If it is not, edit the project as described above. To make things easier, remember to copy the **Advanced Combat Tracker.XML** file to ACT's folder so that Visual Studio will load the Intellisense documentation. (As described earlier)
 
 The sample .cs file can be distributed as-is. As long as Visual Studio does not force any long strings into a **.resx** file, the **.cs** file has no dependencies and can be loaded directly as a plugin instead of compiling to a DLL. 
+***
+For additional references, you can find source-code style plugin examples [here](https://github.com/EQAditu/AdvancedCombatTracker/tree/master/Plugins/Standalone).  These will range from simple to in-depth in no particular order.
