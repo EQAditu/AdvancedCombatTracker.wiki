@@ -26,10 +26,10 @@ Updates are handled by plugin code and can be more flexible.  See the **Code Exa
 # Available Plugin API Methods
 Once hosted, several ACT API methods become available.
 * API
-  * [`PluginDownload()`](https://advancedcombattracker.com/apidoc/?topic=html/M_Advanced_Combat_Tracker_FormActMain_PluginDownload.htm)
-  * [`PluginGetRemoteDateUtc()`](https://advancedcombattracker.com/apidoc/?topic=html/M_Advanced_Combat_Tracker_FormActMain_PluginGetRemoteDateUtc.htm)
-  * [`PluginGetRemoteVersion()`](https://advancedcombattracker.com/apidoc/?topic=html/M_Advanced_Combat_Tracker_FormActMain_PluginGetRemoteVersion.htm)
-  * [`PluginGetGithubApi()`](https://advancedcombattracker.com/apidoc/?topic=html/M_Advanced_Combat_Tracker_FormActMain_PluginGetGithubApi.htm)
+  * [`PluginDownload()`](https://advancedcombattracker.com/apidoc/html/M_Advanced_Combat_Tracker_FormActMain_PluginDownload.htm)
+  * [`PluginGetRemoteDateUtc()`](https://advancedcombattracker.com/apidoc/html/M_Advanced_Combat_Tracker_FormActMain_PluginGetRemoteDateUtc.htm)
+  * [`PluginGetRemoteVersion()`](https://advancedcombattracker.com/apidoc/html/M_Advanced_Combat_Tracker_FormActMain_PluginGetRemoteVersion.htm)
+  * [`PluginGetGithubApi()`](https://advancedcombattracker.com/apidoc/html/M_Advanced_Combat_Tracker_FormActMain_PluginGetGithubApi.htm)
 * Code Examples
   * [Example using `PluginDownload()` and `PluginGetRemoteDateUtc()`](https://gist.github.com/EQAditu/4d6e3a1945fed2199f235fedc1e3ec56#Act_Plugin_Update.cs)
   * [Example using `PluginDownload()`, `PluginGetRemoteVersion()`, `UnZip()` and `TraySlider`](https://gist.github.com/EQAditu/e58bd92181a3ad42c333e5296bc8d44a#Act_Plugin_Update2.cs)
@@ -44,4 +44,4 @@ Once hosted, several ACT API methods become available.
   - `PluginGetGithubApi()` gets the cached response(JSON) from the GitHub APIs that's stored on ACT's website.
 
 # Final Implementation
-Once you have configured your plugin with the ID that is given, you may wish to test things before the listing goes public on the ACT website.  Once everything is ready, the ID will be made public and the plugin will appear on the Downloads page and within ACT where applicable.  To update your plugin, simply replace the files on the FTP server or make a new release on GitHub.  The rest is automatic.
+Once you have configured your plugin with the ID that is given, you may wish to test things before the listing goes public on the ACT website.  At first, the ID is invisible but functional.  Once everything is ready, the ID will be made public and the plugin will appear on the Downloads page and within ACT where applicable.  To update your plugin, simply replace the files on the FTP server or make a new release on GitHub.  The rest is automatic.
