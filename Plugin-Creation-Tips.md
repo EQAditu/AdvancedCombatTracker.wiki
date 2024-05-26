@@ -1,7 +1,7 @@
 # Plugin Creation Tips
 Plugins for ACT are normal .NET Framework(4.x) assemblies. They can either be pre-compiled (\*.dll / \*.exe), or ACT can compile plugin source code on-the-fly (\*.cs / \*.vb).
 
-To be loaded by ACT, they must implement the plugin interface `Advanced_Combat_Tracker.`[`IActPluginV1`](https://advancedcombattracker.com/apidoc/?topic=html/T_Advanced_Combat_Tracker_IActPluginV1.htm). This interface consists of a main entry point, and a exit method to dispose resources in.
+To be loaded by ACT, they must implement the plugin interface `Advanced_Combat_Tracker.`[`IActPluginV1`](https://advancedcombattracker.com/apidoc/html/T_Advanced_Combat_Tracker_IActPluginV1.htm). This interface consists of a main entry point, and a exit method to dispose resources in.
 
 To create plugins I suggest you use an IDE like Visual Studio.
 Microsoft supplies, free of charge, Community versions of their Visual Studio suites. The only caveat is that you must link it to a Microsoft account so that it can activate/maintain the free license.
@@ -54,7 +54,7 @@ One word of warning for creating plugins with GUIs. Most of the events that come
 
 Changing this boolean to true will cause all cross thread calls to raise an exception.  By default this is off within ACT, but you can temporarily turn it on to test your plugin code.  There is probably no code in ACT that still is written around this, but be aware it might affect ACT or other plugins.
 
-ACT has a collection of static helper methods in the [`ThreadInvokes`](https://advancedcombattracker.com/apidoc/?topic=html/T_Advanced_Combat_Tracker_ThreadInvokes.htm) class.  This is a throwback to when the C# language did not make it very easy to create an inline Form.Invoke().  But the helpers will detect if the Invoke is required before using that more expensive path.
+ACT has a collection of static helper methods in the [`ThreadInvokes`](https://advancedcombattracker.com/apidoc/html/T_Advanced_Combat_Tracker_ThreadInvokes.htm) class.  This is a throwback to when the C# language did not make it very easy to create an inline Form.Invoke().  But the helpers will detect if the Invoke is required before using that more expensive path.
 ```csharp
 void oFormActMain_AfterCombatAction(bool isImport, CombatActionEventArgs actionInfo)
 {
